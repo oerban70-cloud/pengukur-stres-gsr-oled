@@ -8,7 +8,7 @@ level TENANG / WASPADA / STRES. Saat level STRES, buzzer berbunyi tiga
 kali dan LED merah menyala — tanda waktunya istirahat.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/xKhLjd6df_w
 
 ## Komponen
 
